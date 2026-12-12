@@ -1,42 +1,34 @@
-# Hotel-Booking-Analysis-Using-Python
-# Project Overview
+# Hotel Booking Analysis | Python
 
-This repository contains a Hotel Booking Analysis project that leverages Python to explore and analyze hotel booking data. The goal of this project is to gain insights into booking patterns, customer preferences, seasonal trends, room occupancy, and pricing strategies using real-world hotel booking datasets.
+## Business objective
+Understand hotel reservation cancellations and pricing patterns to support booking and revenue management decisions.
 
-In this analysis, we will utilize Python's data manipulation and visualization libraries, including Pandas, Matplotlib, Seaborn, and Scikit-learn, to derive actionable insights that could benefit hotel management in optimizing operations, pricing, and customer satisfaction.
+## Tools
+Python, pandas, Matplotlib, Seaborn, Jupyter Notebook.
 
-# Technologies Used
+## Dataset
+The original CSV contains 119,390 records and 32 columns covering city and resort hotel bookings, reservation status, average daily rate (ADR), country and market segment.
 
-Python – Programming language used for data analysis.
-Pandas – For data manipulation and cleaning.
-Matplotlib & Seaborn – For data visualization and plotting.
-Scikit-learn – For machine learning models (optional for predictive analysis).
-Jupyter Notebook – For interactive development and analysis.
-Numpy – For numerical calculations.
-SQL – For querying data (if applicable).
-# Project Features
+## Analysis workflow
+- Inspect data types, missing values and descriptive statistics.
+- Convert reservation status dates, drop company and agent columns, remove remaining missing values and filter ADR values to below 5,000.
+- Compare cancellations across hotel types and reservation-status months.
+- Explore ADR trends, cancellation counts by country and market-segment composition.
+- Compare daily average ADR for canceled and non-canceled reservations.
 
-The project covers the following aspects of hotel booking analysis:
+## Key finding
+The notebook's saved output shows that 37.13% of reservations in the cleaned analysis dataset were canceled and 62.87% were not canceled. This is a descriptive result, not a prediction or a causal estimate.
 
-Data Exploration and Cleaning:
-Exploring missing values, duplicates, and outliers.
-Handling categorical and numerical data preprocessing.
+## Project files
+- [Analysis notebook](Data%20Analysis%20%28Hotel%20Booking%29.ipynb)
+- [Booking dataset](hotel_bookings%202.csv)
+- [Project report](Report.pdf)
+- [Additional resources](Hotel%20Booking%20End%20to%20End%20Project%20Resources.zip)
 
-Booking Trends:
-Analyzing booking trends over time (seasonality, peaks in booking patterns).
-Identifying customer preferences by nationality, customer type, and room type.
+## How to run
+Download the notebook and CSV into the same folder. Install dependencies with `pip install pandas matplotlib seaborn notebook`, open the notebook in Jupyter and run cells in order. Some plotting calls may require adjustment for newer Seaborn versions.
 
-Cancellation Analysis:
-Investigating why bookings are canceled and the effect of cancellations on revenue.
-Comparing the booking status between the two types of hotels (e.g., resort vs. city hotel).
+## Business application
+Use cancellation and ADR patterns to guide further investigation of booking policies, seasonal pricing and market segments. No predictive model is claimed.
 
-Revenue and Pricing Analysis:
-Exploring the relationship between booking length, room type, and pricing.
-Identifying pricing trends based on the time of year, room type, and occupancy rates.
-
-Predictive Modeling (Optional):
-Developing a machine learning model to predict cancellations or future booking behavior.
-Implementing regression analysis to predict room pricing based on various features.
-
-Visualizations:
-Creating visual representations of key metrics such as booking status, seasonal trends, and pricing patterns.
+**Author:** Ravi Navapariya
